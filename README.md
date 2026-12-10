@@ -1,1 +1,1 @@
-yayyy, w muse ember. Anyways  https://hello-world.ayhantravac1.workers.dev/play/?placeId=134649509355224 (its good for testing exec i guess)
+yayyy, w muse ember. Anyways  https://hello-world.ayhantravac1.workers.dev/play/?placeId=134649509355224 (its good for testing exec i guess) actually everything in general. If wasm abort alot that means ur memory went over the limit and crash or some error that is temporary that idgaf about.
